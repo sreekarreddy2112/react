@@ -1,0 +1,86 @@
+props:
+props are known as properties
+which are used to pass the data from one component to another conponent
+which means parent component to child componentnot from child to parent but there is a communication
+one way data binding
+unidirectional data flow
+props are immutable
+props are read only purpose
+types of patterns:
+standard props
+destructuring props
+default props
+PROPDRILLING:
+pass the data to the nested components unnecessarily
+
+PROPS VS STATE:
+props are known as properties
+pass data from parent to child
+priops are immutable
+props are only read purpose
+STATE:
+stateis used to store and manage the data inside the component
+state is mutable
+so we can modify the state only using hooks like usestate
+REAL DOM:
+when any changes occured it will reload entire page
+VIRTUAL DOM:
+it is copy of real DOM
+when any changes occured insted of reloading entire page it changes the updated parts.
+DOM:
+real DOM ---js
+virtual DOM--react
+two virtual DOM:
+old virtual dom: it holds the old data 
+new virtual dom: it holds the updated data
+DIFFING ALGORITHM:
+it is process  ijn which it   compares old virtuial dom and new virtual dom
+RECONCILLATION:
+it is aprocess used in react to update the real dom after completion of diffing algorithm.
+REACT ROUTERDOM:
+it is routing library which is used to bnavigate from one page to another page
+npm i react -router-dom
+browserRouter - whioch wraps the entire component
+routes - it is container which contains individual routes
+Route- it has two attributes --path element --single tag
+link - it is a tag which is replacementr for anchor tag -paired tag
+components  pages  layout     ROUTERDOM
+headrer     home   MainLayout 
+footer      about
+            products
+            cart 
+            contact
+conditional rendering:
+based on the condition it will update the ui
+if -else
+ternary
+switch
+short circuit method:
+logical and -&&
+logical or ||
+=========================================================
+useNavigator:
+it is a react router hook
+which is used for navigation purpose from one page to another page
+syntax:
+    let navigate=useNavigate()
+    navigate()
+
+=============================================
+component is a re-usable block of code
+it will return in jsx
+it must start with capital letter
+we can write js code in jsx inside the curly braces
+`` backtics are template literals and ${} is called string interpolation
+=======================================================================
+LIST RENDERING:
+---------------------
+it is used to display the information
+========================================================================
+UseEffect
+======================================
+it is used to make an api call 
+it is used to perform side effect like api calling and manually changing the dom
+SYNTAX:
+------------------
+useEffect(function(){ fetch("url").then().then()},[])=> it will call only once.
